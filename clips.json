@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "clips": [
     {
       "id": "2026-10-16-38196",
@@ -808,6 +808,24 @@
       "transcript": "policy and how policymakers should be thinking. I mean, what the AVR said in its last report at the time of the budget was that the revisions came out too late for them to evaluate them properly and update their numbers for this particular set of forecasts, but obviously we are expecting them to comment in detail that in the spring when their net set of forecasts come out, and it will be very interesting to see the extent to which they do revise in a more optimistic way. I guess the really interesting question for me, Jim, I'd be interested to know what your sort of intuitive view about this would be.",
       "auto_transcript": true,
       "episode_link": "",
+      "focus": [],
+      "reductions": []
+    },
+    {
+      "id": "2026-11-30-99381",
+      "date": "2026-11-30",
+      "title": "Is Spain's far right returning to power?",
+      "speaker": "The News Agents",
+      "accent": "британский",
+      "topic": "новости и политика",
+      "level": 4,
+      "audio": "https://episodes.captivate.fm/episode/99ae8bc5-6114-4af6-8906-8bce64303f40.mp3?aw_0_1st.showid=c49390b9-6909-4cd3-a974-e270cf686f27&aw_0_1st.episodeid=99ae8bc5-6114-4af6-8906-8bce64303f40",
+      "start": 1767,
+      "end": 1807,
+      "why": "Живая речь, фрагмент с 29:27 выпуска, темп около 207 слов в минуту.",
+      "transcript": "And not so distant era Spanish politics under Franco. And for the far right, for the, and let's call them far right, for the Vox party, rather like the AFD in Germany, what's so interesting about them is they've moved further to the right as they've become more popular. So Marine Le Pen has tried to sort of tone things down a bit and be more moderate, partly because her father was such an abrasive figure. What the AFD have done under Alice Weidel and what Vox is doing under Santiago Abascal is to move further to the right and they will then set the mood and the weather for the senior coalition partner in the Partido Popular. So the whole shift, the whole party, the whole shebang is slowly moving to the right.",
+      "auto_transcript": true,
+      "episode_link": "https://www.thenewsagents.co.uk/",
       "focus": [],
       "reductions": []
     }
