@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "clips": [
     {
       "id": "2026-10-16-38196",
@@ -844,6 +844,24 @@
       "transcript": "And he's a former paratrooper, pretty charismatic guy, fought in Iraq, fought in Afghanistan, but he's anti-NATO. He's basically making a big thing about Maloney being too close to Brussels. So I think with all of this stuff, and then you've taken, you know, we were in Brussels yesterday talking to Kaya Callas, which is our leading interview on Monday. She was good, by the way, wasn't she? She was very good, she was very good. Looking forward to that very much, yeah. So if Le Pen comes in in France, which looks likely at the moment, by the way, if he's listening and he speaks remotely good English, David Lissner, we would like to talk to you. This is this guy who's emerged out of nowhere and he's currently third in the polls in France.",
       "auto_transcript": true,
       "episode_link": "",
+      "focus": [],
+      "reductions": []
+    },
+    {
+      "id": "2026-12-03-1252",
+      "date": "2026-12-03",
+      "title": "Paul Sinton-Hewitt, founder of parkrun",
+      "speaker": "Desert Island Discs",
+      "accent": "британский",
+      "topic": "интервью о жизни",
+      "level": 4,
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pk09qm.mp3",
+      "start": 781,
+      "end": 821,
+      "why": "Живая речь, фрагмент с 13:01 выпуска, темп около 195 слов в минуту.",
+      "transcript": "Paul Sinton Hewitt, affection at home in your house was in short supply I think when you were growing up so so where did the love and care that you received as a little boy come from? Constance, my nanny. Constance was the person who fed me, Constance was the person who put me to bed and I'm quite certain I suckled on Constance over those years. I have no way of finding Constance now, I have no idea where she is. She came a very long way from her home to be with us, to look after us and I'm certain she left her children at home to come and do that and that was the way in South Africa in those early days.",
+      "auto_transcript": true,
+      "episode_link": "http://www.bbc.co.uk/programmes/m0033qxc",
       "focus": [],
       "reductions": []
     }
