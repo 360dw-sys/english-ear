@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "clips": [
     {
       "id": "2026-10-16-38196",
@@ -952,6 +952,24 @@
       "transcript": "I've just had another conversation for another episode of this series and it has convinced me more than ever that we are living through a huge shift in the way we think, the way we learn, the way we interact with each other. As the government announces a massive overhaul of the national curriculum, contentious overhaul, I might add, I was joined by Jeff Barton. He was a head teacher of a school with 1,600 pupils. And then he was the general secretary of the Association of School and College Leaders for seven years. This guy knows more than most about how change can actually be facilitated in our schools and where the teachers have the time for it.",
       "auto_transcript": true,
       "episode_link": "",
+      "focus": [],
+      "reductions": []
+    },
+    {
+      "id": "2026-12-09-58325",
+      "date": "2026-12-09",
+      "title": "Michel Roux, chef and restaurateur",
+      "speaker": "Desert Island Discs",
+      "accent": "британский",
+      "topic": "интервью о жизни",
+      "level": 4,
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pl381m.mp3",
+      "start": 1402,
+      "end": 1441,
+      "why": "Живая речь, фрагмент с 23:22 выпуска, темп около 194 слов в минуту.",
+      "transcript": "If I decided not to do my national service, I would have to relinquish my French nationality. Dad was kind of okay with it. Mum, definitely not. She said, no my son, you've got to keep French. Do your military service. At the time I said, no, I really don't want a waste of a year being a soldier. But dad said, well listen, I know a few people in the military that are actually chefs and if I have a word, maybe we can pull a few strings and rather than spending 12 months being a soldier, you can actually be in either an officer's mess or somewhere where you're actually not wasting a year, you're actually learning and cooking.",
+      "auto_transcript": true,
+      "episode_link": "http://www.bbc.co.uk/programmes/m00342kr",
       "focus": [],
       "reductions": []
     }
