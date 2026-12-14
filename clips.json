@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "clips": [
     {
       "id": "2026-10-16-38196",
@@ -1042,6 +1042,24 @@
       "transcript": "You've probably heard us banging on about News Agents Plus, where Lewis Goodall and I do a question-and-answer session every week. And just to give you a taste of what you are missing, if you haven't yet subscribed, we're going to do a couple of question-and-answers, and you'll just think, oh, my God, I've got to sign up having listened to the wit and wisdom and, you know, just insight of the great Lewis Goodall and the very average John Soper. Right, I will kind of get on with the question and stop waffling. Hi, John. You mentioned in your show on the license fee this week, all the successful podcasts outside of the BBC.",
       "auto_transcript": true,
       "episode_link": "https://www.thenewsagents.co.uk/",
+      "focus": [],
+      "reductions": []
+    },
+    {
+      "id": "2026-12-14-58163",
+      "date": "2026-12-14",
+      "title": "The Future of Work: Hustle Culture vs Wellness Wednesdays",
+      "speaker": "The Rest Is Politics",
+      "accent": "британский",
+      "topic": "политика",
+      "level": 3,
+      "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT1431305787.mp3",
+      "start": 293,
+      "end": 329,
+      "why": "Живая речь, фрагмент с 4:53 выпуска, темп около 180 слов в минуту.",
+      "transcript": "So, what is the way forward for the workplace? How can it be more inclusive? Amelia said something that really stayed with me. She's confident that her flexible, employee-centered approach has helped her grow her business, and the numbers confirm that that is the case. But she can't deny that there's a whisper on her shoulder, that she sometimes wonders, what if everybody was working into the night and going hell for leather to meet targets? Would they be growing even more? And then there's Charlie. He ran a business with tens of thousands of employees, and he's been in the workplace for longer.",
+      "auto_transcript": true,
+      "episode_link": "",
       "focus": [],
       "reductions": []
     }
