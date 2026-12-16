@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "clips": [
     {
       "id": "2026-10-16-38196",
@@ -1060,6 +1060,24 @@
       "transcript": "So, what is the way forward for the workplace? How can it be more inclusive? Amelia said something that really stayed with me. She's confident that her flexible, employee-centered approach has helped her grow her business, and the numbers confirm that that is the case. But she can't deny that there's a whisper on her shoulder, that she sometimes wonders, what if everybody was working into the night and going hell for leather to meet targets? Would they be growing even more? And then there's Charlie. He ran a business with tens of thousands of employees, and he's been in the workplace for longer.",
       "auto_transcript": true,
       "episode_link": "",
+      "focus": [],
+      "reductions": []
+    },
+    {
+      "id": "2026-12-16-71890",
+      "date": "2026-12-16",
+      "title": "Professor Hannah Fry, mathematician",
+      "speaker": "Desert Island Discs",
+      "accent": "британский",
+      "topic": "интервью о жизни",
+      "level": 4,
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pm32d1.mp3",
+      "start": 892,
+      "end": 932,
+      "why": "Живая речь, фрагмент с 14:52 выпуска, темп около 219 слов в минуту.",
+      "transcript": "My mum was like, okay, just get your degree out of the way. So I went and did massive theoretical physics and then some quick masters and then PhD and then by then, but any day now. How does somebody so obviously perfect for the place as you not get into Cambridge? Well, I did. I did get in. And then the thing is, is that Cambridge is the best place in the entire world to study mathematics. I'm not just saying that because I'm there. I'm like, this is my objective unbiased opinion. Okay. It has this incredible history, this incredible lineage. But because of that, they have to have a way to distinguish between students, right? Just getting straight A's at A level isn't enough. So they have another exam that they put on top, which is called the step paper.",
+      "auto_transcript": true,
+      "episode_link": "http://www.bbc.co.uk/programmes/m00349lw",
       "focus": [],
       "reductions": []
     }
