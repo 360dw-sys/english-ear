@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "clips": [
     {
       "id": "2026-10-16-38196",
@@ -1204,6 +1204,24 @@
       "transcript": "I wouldn't use the word persuade. What word would you use? We talk about it. I ask, what do you hope to accomplish? And then I'd support that process. Can we role play? I pretend I'm an artist who wants to write an album. Okay. So I am actually learning to DJ. I've been learning for like four years. What would you say to me? So I could come to you and say, Rick, I want to make an album. What would the first questions be to me? Play me the, of all the things you've made, play me your favorites. Let's talk about it. I would listen to it. And then we would talk about it. So I play you, let's say it's a house song. I play it. I said, this is my favorite. I would tell you whatever I think about it.",
       "auto_transcript": true,
       "episode_link": "",
+      "focus": [],
+      "reductions": []
+    },
+    {
+      "id": "2026-12-23-70888",
+      "date": "2026-12-23",
+      "title": "The Hidden Advantage Of Starting Late",
+      "speaker": "The High Performance Podcast",
+      "accent": "британский",
+      "topic": "успех и мышление",
+      "level": 4,
+      "audio": "https://sphinx.acast.com/p/acast/s/the-high-performance-podcast/e/6b2a3d184c532d8cc42adc7e/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&sig=Qg1uxLAG0myMiP8TpAiNDF-G5mTJApLE-IKuWKU91RA",
+      "start": 1393,
+      "end": 1439,
+      "why": "Живая речь, фрагмент с 23:13 выпуска, темп около 209 слов в минуту.",
+      "transcript": "I had gone down the academic route. I graduated from college with a diploma in marketing and a degree in international business and a little bit of French as well too because I lived in Brussels for six months when I worked there I've got my degree to go back into business to go back into and because I had that mindset it unburdened me to play well. Tom I want kids I want to make sure the kids have a plan B because that will unburden them to pursue plan A. So there you go that's three people who by anyone's definition of high performance Brian Cox, Tim Peek and Paul McGinley are high performers right but all of them were in a place where they hadn't yet found what they wanted to be so Brian had to go back to university at 23 so Tim Peek didn't get a degree until he was 33.",
+      "auto_transcript": true,
+      "episode_link": "https://shows.acast.com/the-high-performance-podcast/episodes/the-hidden-advantage-of-starting-late",
       "focus": [],
       "reductions": []
     }
