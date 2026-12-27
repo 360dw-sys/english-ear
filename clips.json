@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "clips": [
     {
       "id": "2026-10-16-38196",
@@ -1276,6 +1276,24 @@
       "transcript": "Get 10% off your first month at betterhelp.com slash rest politics. Here's to better holidays with better help. Cost and coverage may vary. Discount cannot be combined with insurance. Shaq here. What's it like to buy a car from Carvana 100% online and get it delivered to your door? Let me tell you. Your car is here, Mr. Shaq. Thank you, Mr. Carvana guy. Can't wait to take it for a spin. Only the best for you, Mr. Shaq. Hey, have you always been so big, tall and handsome? Not always. I was 6'10 once. 7 days to love it or return it, Mr. Shaq. Not that I would. You never do. No, I never do. So buy your car today on Carvana.",
       "auto_transcript": true,
       "episode_link": "",
+      "focus": [],
+      "reductions": []
+    },
+    {
+      "id": "2026-12-27-94599",
+      "date": "2026-12-27",
+      "title": "Philippa Perry, psychotherapist",
+      "speaker": "Desert Island Discs",
+      "accent": "британский",
+      "topic": "интервью о жизни",
+      "level": 4,
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0ppv9cl.mp3",
+      "start": 1199,
+      "end": 1235,
+      "why": "Живая речь, фрагмент с 19:59 выпуска, темп около 226 слов в минуту.",
+      "transcript": "I did miss my mum yeah I did I missed the dog I missed my own bed I missed not having a roof on my own. Is it right that at one stage you you were upset because you felt like you couldn't remember what your mum looked like? Yeah that was when I was very early on in like the first few terms I just couldn't stop crying because I couldn't remember what my mum's face looked like. Actually I'm not very good at remembering faces so I can think that might have been what that's about but we never talked about things like face blindness in the old days. No face blindness no dyslexia not allowed to have any of these things. Nothing like that just be normal thank you.",
+      "auto_transcript": true,
+      "episode_link": "http://www.bbc.co.uk/programmes/m0034xrf",
       "focus": [],
       "reductions": []
     }
