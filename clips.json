@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "clips": [
     {
       "id": "2026-10-16-38196",
@@ -1384,6 +1384,24 @@
       "transcript": "Your job as a Muslim-American or Muslim-British or Muslim-European is not to defend Hamas or the Palestinian government. Your job as a Jewish Brit is not to defend the state of Israel and it's kind of been pushed on us that if you're really a good Jew, if you're a good Muslim, you must defend this or that group. No, it's not. It's exactly the opposite. We have to come together to hold them accountable, to speak truth, to work together, to protect each other, to support each other. And look, Northern Ireland, we talked about earlier, Northern Ireland, Clinton didn't wake up one day and decide, you know what, I'm going to invest in peace in Northern Ireland.",
       "auto_transcript": true,
       "episode_link": "",
+      "focus": [],
+      "reductions": []
+    },
+    {
+      "id": "2027-01-02-7237",
+      "date": "2027-01-02",
+      "title": "Max Richter, composer",
+      "speaker": "Desert Island Discs",
+      "accent": "британский",
+      "topic": "интервью о жизни",
+      "level": 4,
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pnnmpw.mp3",
+      "start": 1023,
+      "end": 1060,
+      "why": "Живая речь, фрагмент с 17:03 выпуска, темп около 234 слов в минуту.",
+      "transcript": "Did it involve like a soldering iron? Oh yeah, it's literally a bag of components and like a big PCB and like here's your soldering iron, now you start. I would have thought your dad would finally be impressed, that's engineering. It is engineering and actually that was a little moment where we did connect a bit, although by that time he'd largely left home, so you know, he was a kind of sketchy presence. Did you ever get a sound out of them? Oh yeah, I mean it kind of, you know, I switched it on and the lights came on and it kind of, yeah, made some good noises. Good for you. I know that you also are a debt of musical gratitude to Mick the milkman, who I must ask you about. He sounds incredibly funny.",
+      "auto_transcript": true,
+      "episode_link": "http://www.bbc.co.uk/programmes/m0034lwq",
       "focus": [],
       "reductions": []
     }
